@@ -66,6 +66,7 @@ h2{font:800 clamp(30px,5vw,44px)/1.1 'Playfair Display',Georgia,serif;margin:0 0
       <p class="sub">Tulifunga ndoa tarehe 9 Desemba 2026. Sasa tunawakaribisha mjumuike nasi kusherehekea mwanzo wa maisha yetu mapya.</p>
       <div class="acts">
         <a class="btn red" href="#ujumbe">Tuachie ujumbe</a>
+        <a class="btn ghost" href="#ratiba">Ratiba ya sherehe</a>
         <a class="btn ghost" href="#mahali">Mahali pa sherehe</a>
       </div>
     </div>
@@ -112,6 +113,7 @@ h2{font:800 clamp(30px,5vw,44px)/1.1 'Playfair Display',Georgia,serif;margin:0 0
 .tl .when{font:700 15px/1.3 Lora,serif;color:var(--soft)}
 .tl h3{margin:2px 0 4px;font:800 22px/1.2 'Playfair Display',serif;color:light-dark(var(--em),var(--gold2))}
 .tl p{margin:0;color:var(--soft)}
+a.tag{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;text-decoration:underline;text-underline-offset:3px}
 .tag{display:inline-block;margin-top:6px;padding:2px 12px;border-radius:999px;background:light-dark(#e6f2ea,#173a2b);color:light-dark(var(--em),#9fe0b9);font-size:14px;font-weight:700}
 @media(max-width:760px){.story .wrap{grid-template-columns:1fr}}
 </style>
@@ -134,11 +136,109 @@ h2{font:800 clamp(30px,5vw,44px)/1.1 'Playfair Display',Georgia,serif;margin:0 0
       </li>
       <li>
         <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.5 12 21 12 21z"/></svg></span>
-        <div class="when">Jumamosi, 12 Desemba 2026 · kuanzia saa 10:00 jioni</div>
+        <div class="when">Jumamosi, 12 Desemba 2026 · saa 12:00 jioni hadi 5:30 usiku</div>
         <h3>Sherehe ya harusi</h3>
         <p>Santiago, Kwa Pengo, Kiluvya Madukani. Tafadhali njoo na kuponi yako ya kuingilia.</p>
+        <a class="tag" href="#ratiba">Tazama ratiba kamili</a>
       </li>
     </ol>
+  </div>
+</section>
+
+<!-- ============ RATIBA ============ -->
+<style>
+.ratiba{background:light-dark(#fffaf0,#0b1f17)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.r-meta{display:flex;flex-wrap:wrap;gap:10px 14px;margin:0 0 22px;padding:0;list-style:none}
+.r-meta li{background:var(--card);border:1.5px solid var(--gold);border-radius:999px;padding:8px 18px;font-weight:700}
+.r-note{max-width:62ch;margin:0 0 20px;padding:14px 18px;border-radius:16px;background:light-dark(#e6f2ea,#173a2b);color:light-dark(var(--em),#cdeedb);font-size:16px}
+.r-card{background:var(--card);border:2px solid var(--gold);border-radius:24px;overflow:hidden}
+.r-tab{width:100%;border-collapse:collapse;font-size:18px}
+.r-tab caption{text-align:left;padding:16px 20px;font:800 20px/1.3 'Playfair Display',serif;color:light-dark(var(--em),var(--gold2));border-bottom:1px solid var(--line)}
+.r-tab thead th{background:light-dark(var(--em),#06301f);color:var(--gold2);font:700 15px/1.2 Lora,serif;letter-spacing:.06em;text-transform:uppercase;text-align:left;padding:12px 20px}
+.r-tab tbody th,.r-tab td{padding:14px 20px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+.r-tab tbody tr:nth-child(even){background:light-dark(#f7efe0,#102a1f)}
+.r-tab tbody th{width:11.5em;font-weight:700;color:light-dark(var(--red),var(--gold2))}
+.r-tab .sw{display:block;font-size:19px;font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.r-tab .en{display:block;margin-top:2px;font-size:14px;font-weight:600;color:var(--soft)}
+.r-tab td{font-weight:600;line-height:1.45}
+.r-tab tr.now{background:light-dark(#fff1c9,#3a3010)!important;box-shadow:inset 6px 0 0 var(--gold)}
+.nowtag{display:inline-block;margin-left:10px;padding:1px 10px;border-radius:999px;background:var(--red);color:#fff7e2;font-size:14px;font-weight:700;vertical-align:middle}
+.r-end{margin:22px 0 0;text-align:center}
+.r-end b{display:block;font:400 clamp(40px,7vw,56px)/1.1 Allura,cursive;color:light-dark(var(--red),var(--gold2))}
+@media(max-width:560px){.r-tab{font-size:17px}.r-tab tbody th,.r-tab td{padding:12px 14px}.r-tab thead th{padding:10px 14px}.r-tab tbody th{width:8.4em}.r-tab .sw{font-size:17px}}
+@media print{.r-card{border-color:#000}.r-tab tr.now{box-shadow:none}}
+</style>
+<section class="band ratiba" id="ratiba" aria-labelledby="rh">
+  <div class="wrap">
+    <h2 id="rh">Ratiba ya sherehe</h2>
+    <ul class="r-meta" aria-label="Taarifa za sherehe">
+      <li>Jumamosi, 12 Desemba 2026</li>
+      <li>Saa 12:00 jioni hadi 5:30 usiku</li>
+      <li>Santiago, Kwa Pengo, Kiluvya Madukani</li>
+    </ul>
+    <p class="r-note">Muda umeandikwa kwa saa za Kiswahili. Saa 12:00 jioni ni sawa na <span lang="en">6:00 PM</span>, na saa 5:30 usiku ni sawa na <span lang="en">11:30 PM</span>. Muda kwa saa za Kizungu umeandikwa chini ya kila kipengele.</p>
+    <div class="r-card">
+      <table class="r-tab">
+        <caption>Vipengele 13 vya sherehe, kwa mpangilio</caption>
+        <thead><tr><th scope="col">Muda</th><th scope="col">Kipengele</th></tr></thead>
+        <tbody>
+          <tr data-s="18:00" data-e="18:30">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T18:00+03:00">12:00</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T18:30+03:00">12:30</time></span><span class="en" lang="en">6:00 – 6:30 PM</span></th>
+            <td>Kuwasili na kupokelewa kwa wageni<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="18:30" data-e="18:45">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T18:30+03:00">12:30</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T18:45+03:00">12:45</time></span><span class="en" lang="en">6:30 – 6:45 PM</span></th>
+            <td>MC kufungua sherehe na kuwakaribisha wageni<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="18:45" data-e="19:15">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T18:45+03:00">12:45</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T19:15+03:00">1:15</time></span><span class="en" lang="en">6:45 – 7:15 PM</span></th>
+            <td>Dua na sala<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="19:15" data-e="19:45">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T19:15+03:00">1:15</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T19:45+03:00">1:45</time></span><span class="en" lang="en">7:15 – 7:45 PM</span></th>
+            <td>Muziki na kaswida<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="19:45" data-e="20:15">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T19:45+03:00">1:45</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T20:15+03:00">2:15</time></span><span class="en" lang="en">7:45 – 8:15 PM</span></th>
+            <td>Kuingia kwa maharusi ukumbini kwa shangwe na burudani<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="20:15" data-e="20:45">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T20:15+03:00">2:15</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T20:45+03:00">2:45</time></span><span class="en" lang="en">8:15 – 8:45 PM</span></th>
+            <td>Utambulisho wa maharusi, familia na wageni<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="20:45" data-e="21:15">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T20:45+03:00">2:45</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T21:15+03:00">3:15</time></span><span class="en" lang="en">8:45 – 9:15 PM</span></th>
+            <td>Kukata keki<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="21:15" data-e="21:30">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T21:15+03:00">3:15</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T21:30+03:00">3:30</time></span><span class="en" lang="en">9:15 – 9:30 PM</span></th>
+            <td>Kutoa zawadi kwa maharusi<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="21:30" data-e="22:00">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T21:30+03:00">3:30</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T22:00+03:00">4:00</time></span><span class="en" lang="en">9:30 – 10:00 PM</span></th>
+            <td>Nasaha kwa maharusi kutoka kwa wazazi wa pande zote mbili<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="22:00" data-e="22:45">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T22:00+03:00">4:00</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T22:45+03:00">4:45</time></span><span class="en" lang="en">10:00 – 10:45 PM</span></th>
+            <td>Chakula cha wageni<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="22:45" data-e="23:10">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T22:45+03:00">4:45</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T23:10+03:00">5:10</time></span><span class="en" lang="en">10:45 – 11:10 PM</span></th>
+            <td>Muziki na kaswida<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="23:10" data-e="23:20">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T23:10+03:00">5:10</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T23:20+03:00">5:20</time></span><span class="en" lang="en">11:10 – 11:20 PM</span></th>
+            <td>Shukrani kwa wageni na waandaaji<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+          <tr data-s="23:20" data-e="23:30">
+            <th scope="row"><span class="sw"><time datetime="2026-12-12T23:20+03:00">5:20</time><span aria-hidden="true"> – </span><span class="sr"> hadi </span><time datetime="2026-12-12T23:30+03:00">5:30</time></span><span class="en" lang="en">11:20 – 11:30 PM</span></th>
+            <td>Kufunga sherehe na kuagana<span class="nowtag" hidden>Sasa hivi</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="r-end"><b>Hongereni Maharusi!</b>Mungu awajalie upendo, amani na furaha ya kudumu.</p>
   </div>
 </section>
 
@@ -243,7 +343,7 @@ h2{font:800 clamp(30px,5vw,44px)/1.1 'Playfair Display',Georgia,serif;margin:0 0
         <p class="place">Kwa Pengo, Kiluvya Madukani, Kisarawe</p>
         <dl>
           <dt>Siku</dt><dd>Jumamosi, 12 Desemba 2026</dd>
-          <dt>Muda</dt><dd>Kuanzia saa 10:00 jioni</dd>
+          <dt>Muda</dt><dd>Saa 12:00 jioni hadi 5:30 usiku <span lang="en">(6:00 PM – 11:30 PM)</span></dd>
           <dt>Kuingia</dt><dd>Kwa kuponi ya Single au Double</dd>
         </dl>
         <a class="btn red" id="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Santiago+Kwa+Pengo+Kiluvya+Madukani+Kisarawe" target="_blank" rel="noopener">Fungua kwenye ramani</a>
@@ -345,8 +445,8 @@ const PICHA = [
   {src: 'img/wanandoa.jpg', alt: 'Nawazi na Anna'}
 ];
 
-/* ---- countdown: Jumamosi 12/12/2026 saa 10 jioni (16:00 EAT = 13:00 UTC) ---- */
-const target = Date.UTC(2026, 11, 12, 13, 0, 0);
+/* ---- countdown: Jumamosi 12/12/2026 saa 12 jioni (18:00 EAT = 15:00 UTC) ---- */
+const target = Date.UTC(2026, 11, 12, 15, 0, 0);
 const $ = id => document.getElementById(id);
 const pad = n => String(n).padStart(2, '0');
 function tick() {
@@ -360,6 +460,22 @@ function tick() {
   setTimeout(tick, 1000 - Date.now() % 1000);
 }
 tick();
+
+/* ---- ratiba: mark the item happening now (East Africa Time) ---- */
+function nowRow() {
+  const eat = new Date(Date.now() + 3 * 3600000);
+  const today = eat.getUTCFullYear() === 2026 && eat.getUTCMonth() === 11 && eat.getUTCDate() === 12;
+  const mins = eat.getUTCHours() * 60 + eat.getUTCMinutes();
+  const toM = v => { const [h, m] = v.split(':'); return h * 60 + +m; };
+  document.querySelectorAll('#ratiba tbody tr').forEach(tr => {
+    const on = today && mins >= toM(tr.dataset.s) && mins < toM(tr.dataset.e);
+    tr.classList.toggle('now', on);
+    if (on) tr.setAttribute('aria-current', 'time'); else tr.removeAttribute('aria-current');
+    tr.querySelector('.nowtag').hidden = !on;
+  });
+}
+nowRow();
+setInterval(nowRow, 60000);
 
 /* ---- classroom clips: play only while on screen ---- */
 const vids = document.querySelectorAll('.kz video');
